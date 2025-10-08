@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "U38OUfxM0Cs=",
+  "dgSpecHash": "EvJZNAxyQ+s=",
   "success": true,
-  "projectFilePath": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\Projeto_biblioteca\\Projeto_biblioteca.csproj",
+  "projectFilePath": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\Projeto_biblioteca\\Projeto_biblioteca.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\3bmod\\.nuget\\packages\\bcrypt.net-next\\4.0.3\\bcrypt.net-next.4.0.3.nupkg.sha512",
     "C:\\Users\\3bmod\\.nuget\\packages\\bouncycastle.cryptography\\2.5.1\\bouncycastle.cryptography.2.5.1.nupkg.sha512",

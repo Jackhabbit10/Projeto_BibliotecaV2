@@ -1,97 +1,97 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\",
+  "WorkspaceRootPath": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|c:\\users\\3bmod\\desktop\\projeto_biblioteca\\projeto_biblioteca\\models\\livros.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|solutionrelative:projeto_biblioteca\\models\\livros.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|c:\\users\\3bmod\\desktop\\projeto_bibliotecav2\\projeto_biblioteca\\controllers\\livroscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|solutionrelative:projeto_biblioteca\\controllers\\livroscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|c:\\users\\3bmod\\desktop\\projeto_biblioteca\\projeto_biblioteca\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|c:\\users\\3bmod\\desktop\\projeto_bibliotecav2\\projeto_biblioteca\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|solutionrelative:projeto_biblioteca\\controllers\\usuarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|c:\\users\\3bmod\\desktop\\projeto_biblioteca\\projeto_biblioteca\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|solutionrelative:projeto_biblioteca\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|c:\\users\\3bmod\\desktop\\projeto_biblioteca\\projeto_biblioteca\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|solutionrelative:projeto_biblioteca\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|c:\\users\\3bmod\\desktop\\projeto_biblioteca\\projeto_biblioteca\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|solutionrelative:projeto_biblioteca\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|c:\\users\\3bmod\\desktop\\projeto_biblioteca\\projeto_biblioteca\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|solutionrelative:projeto_biblioteca\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|c:\\users\\3bmod\\desktop\\projeto_biblioteca\\projeto_biblioteca\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|solutionrelative:projeto_biblioteca\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|c:\\users\\3bmod\\desktop\\projeto_biblioteca\\projeto_biblioteca\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|solutionrelative:projeto_biblioteca\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|c:\\users\\3bmod\\desktop\\projeto_biblioteca\\projeto_biblioteca\\autenticacao\\sessionkeys.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|solutionrelative:projeto_biblioteca\\autenticacao\\sessionkeys.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|c:\\users\\3bmod\\desktop\\projeto_biblioteca\\projeto_biblioteca\\models\\autores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|solutionrelative:projeto_biblioteca\\models\\autores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|c:\\users\\3bmod\\desktop\\projeto_biblioteca\\projeto_biblioteca\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|solutionrelative:projeto_biblioteca\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|c:\\users\\3bmod\\desktop\\projeto_biblioteca\\projeto_biblioteca\\controllers\\autorescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|c:\\users\\3bmod\\desktop\\projeto_bibliotecav2\\projeto_biblioteca\\controllers\\autorescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|solutionrelative:projeto_biblioteca\\controllers\\autorescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|c:\\users\\3bmod\\desktop\\projeto_biblioteca\\projeto_biblioteca\\controllers\\generoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|c:\\users\\3bmod\\desktop\\projeto_bibliotecav2\\projeto_biblioteca\\controllers\\generoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|solutionrelative:projeto_biblioteca\\controllers\\generoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|c:\\users\\3bmod\\desktop\\projeto_biblioteca\\projeto_biblioteca\\autenticacao\\sessionauthorizeattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|c:\\users\\3bmod\\desktop\\projeto_bibliotecav2\\projeto_biblioteca\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|solutionrelative:projeto_biblioteca\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|c:\\users\\3bmod\\desktop\\projeto_bibliotecav2\\projeto_biblioteca\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|solutionrelative:projeto_biblioteca\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|c:\\users\\3bmod\\desktop\\projeto_bibliotecav2\\projeto_biblioteca\\models\\livros.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|solutionrelative:projeto_biblioteca\\models\\livros.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|c:\\users\\3bmod\\desktop\\projeto_bibliotecav2\\projeto_biblioteca\\models\\autores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|solutionrelative:projeto_biblioteca\\models\\autores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|c:\\users\\3bmod\\desktop\\projeto_bibliotecav2\\projeto_biblioteca\\autenticacao\\sessionkeys.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|solutionrelative:projeto_biblioteca\\autenticacao\\sessionkeys.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|c:\\users\\3bmod\\desktop\\projeto_bibliotecav2\\projeto_biblioteca\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|solutionrelative:projeto_biblioteca\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|c:\\users\\3bmod\\desktop\\projeto_bibliotecav2\\projeto_biblioteca\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|solutionrelative:projeto_biblioteca\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|c:\\users\\3bmod\\desktop\\projeto_bibliotecav2\\projeto_biblioteca\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|solutionrelative:projeto_biblioteca\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|c:\\users\\3bmod\\desktop\\projeto_bibliotecav2\\projeto_biblioteca\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|solutionrelative:projeto_biblioteca\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|c:\\users\\3bmod\\desktop\\projeto_bibliotecav2\\projeto_biblioteca\\autenticacao\\sessionauthorizeattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|solutionrelative:projeto_biblioteca\\autenticacao\\sessionauthorizeattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|c:\\users\\3bmod\\desktop\\projeto_biblioteca\\projeto_biblioteca\\views\\autores\\criarautor.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|c:\\users\\3bmod\\desktop\\projeto_bibliotecav2\\projeto_biblioteca\\views\\autores\\criarautor.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|solutionrelative:projeto_biblioteca\\views\\autores\\criarautor.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|c:\\users\\3bmod\\desktop\\projeto_biblioteca\\projeto_biblioteca\\views\\autores\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|c:\\users\\3bmod\\desktop\\projeto_bibliotecav2\\projeto_biblioteca\\views\\autores\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|solutionrelative:projeto_biblioteca\\views\\autores\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|c:\\users\\3bmod\\desktop\\projeto_biblioteca\\projeto_biblioteca\\views\\usuarios\\criarusuario.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|c:\\users\\3bmod\\desktop\\projeto_bibliotecav2\\projeto_biblioteca\\views\\usuarios\\criarusuario.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|solutionrelative:projeto_biblioteca\\views\\usuarios\\criarusuario.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|c:\\users\\3bmod\\desktop\\projeto_biblioteca\\projeto_biblioteca\\views\\usuarios\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|c:\\users\\3bmod\\desktop\\projeto_bibliotecav2\\projeto_biblioteca\\views\\usuarios\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|solutionrelative:projeto_biblioteca\\views\\usuarios\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|c:\\users\\3bmod\\desktop\\projeto_biblioteca\\projeto_biblioteca\\views\\generos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|c:\\users\\3bmod\\desktop\\projeto_bibliotecav2\\projeto_biblioteca\\views\\generos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|solutionrelative:projeto_biblioteca\\views\\generos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|c:\\users\\3bmod\\desktop\\projeto_biblioteca\\projeto_biblioteca\\views\\generos\\criargenero.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|c:\\users\\3bmod\\desktop\\projeto_bibliotecav2\\projeto_biblioteca\\views\\generos\\criargenero.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|solutionrelative:projeto_biblioteca\\views\\generos\\criargenero.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|c:\\users\\3bmod\\desktop\\projeto_biblioteca\\projeto_biblioteca\\models\\generos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|c:\\users\\3bmod\\desktop\\projeto_bibliotecav2\\projeto_biblioteca\\models\\generos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|solutionrelative:projeto_biblioteca\\models\\generos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|c:\\users\\3bmod\\desktop\\projeto_biblioteca\\projeto_biblioteca\\models\\usuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|c:\\users\\3bmod\\desktop\\projeto_bibliotecav2\\projeto_biblioteca\\models\\usuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|solutionrelative:projeto_biblioteca\\models\\usuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|c:\\users\\3bmod\\desktop\\projeto_biblioteca\\projeto_biblioteca\\data\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|c:\\users\\3bmod\\desktop\\projeto_bibliotecav2\\projeto_biblioteca\\data\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2718ED3A-4F94-475E-A8D0-29FAC26D2B94}|Projeto_biblioteca\\Projeto_biblioteca.csproj|solutionrelative:projeto_biblioteca\\data\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -102,41 +102,67 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Livros.cs",
-              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\Projeto_biblioteca\\Models\\Livros.cs",
-              "RelativeDocumentMoniker": "Projeto_biblioteca\\Models\\Livros.cs",
-              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\Projeto_biblioteca\\Models\\Livros.cs",
-              "RelativeToolTip": "Projeto_biblioteca\\Models\\Livros.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "UsuariosController.cs",
+              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\Projeto_biblioteca\\Controllers\\UsuariosController.cs",
+              "RelativeDocumentMoniker": "Projeto_biblioteca\\Controllers\\UsuariosController.cs",
+              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\Projeto_biblioteca\\Controllers\\UsuariosController.cs",
+              "RelativeToolTip": "Projeto_biblioteca\\Controllers\\UsuariosController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-04T00:29:40.733Z",
+              "WhenOpened": "2025-09-05T23:03:05.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LivrosController.cs",
+              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\Projeto_biblioteca\\Controllers\\LivrosController.cs",
+              "RelativeDocumentMoniker": "Projeto_biblioteca\\Controllers\\LivrosController.cs",
+              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\Projeto_biblioteca\\Controllers\\LivrosController.cs",
+              "RelativeToolTip": "Projeto_biblioteca\\Controllers\\LivrosController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAiwDUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T19:31:21.151Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\Projeto_biblioteca\\Program.cs",
-              "RelativeDocumentMoniker": "Projeto_biblioteca\\Program.cs",
-              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\Projeto_biblioteca\\Program.cs",
-              "RelativeToolTip": "Projeto_biblioteca\\Program.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAAwCUAAAAAAAAAAAAAAA==",
+              "Title": "AutoresController.cs",
+              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\Projeto_biblioteca\\Controllers\\AutoresController.cs",
+              "RelativeDocumentMoniker": "Projeto_biblioteca\\Controllers\\AutoresController.cs",
+              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\Projeto_biblioteca\\Controllers\\AutoresController.cs",
+              "RelativeToolTip": "Projeto_biblioteca\\Controllers\\AutoresController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-03T23:19:34.198Z",
+              "WhenOpened": "2025-09-06T00:48:38.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GenerosController.cs",
+              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\Projeto_biblioteca\\Controllers\\GenerosController.cs",
+              "RelativeDocumentMoniker": "Projeto_biblioteca\\Controllers\\GenerosController.cs",
+              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\Projeto_biblioteca\\Controllers\\GenerosController.cs",
+              "RelativeToolTip": "Projeto_biblioteca\\Controllers\\GenerosController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-06T00:28:57.749Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
               "Title": "HomeController.cs",
-              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\Projeto_biblioteca\\Controllers\\HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\Projeto_biblioteca\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "Projeto_biblioteca\\Controllers\\HomeController.cs",
-              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\Projeto_biblioteca\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\Projeto_biblioteca\\Controllers\\HomeController.cs",
               "RelativeToolTip": "Projeto_biblioteca\\Controllers\\HomeController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -145,37 +171,24 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "UsuariosController.cs",
-              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\Projeto_biblioteca\\Controllers\\UsuariosController.cs",
-              "RelativeDocumentMoniker": "Projeto_biblioteca\\Controllers\\UsuariosController.cs",
-              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\Projeto_biblioteca\\Controllers\\UsuariosController.cs",
-              "RelativeToolTip": "Projeto_biblioteca\\Controllers\\UsuariosController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAaAAAAAAAAAA==",
+              "DocumentIndex": 6,
+              "Title": "Livros.cs",
+              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\Projeto_biblioteca\\Models\\Livros.cs",
+              "RelativeDocumentMoniker": "Projeto_biblioteca\\Models\\Livros.cs",
+              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\Projeto_biblioteca\\Models\\Livros.cs",
+              "RelativeToolTip": "Projeto_biblioteca\\Models\\Livros.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAABGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-05T23:03:05.363Z",
+              "WhenOpened": "2025-10-04T00:29:40.733Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "_ValidationScriptsPartial.cshtml",
-              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\Projeto_biblioteca\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
-              "RelativeDocumentMoniker": "Projeto_biblioteca\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
-              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\Projeto_biblioteca\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
-              "RelativeToolTip": "Projeto_biblioteca\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-10-03T23:23:55.179Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 10,
               "Title": "Login.cshtml",
-              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\Projeto_biblioteca\\Views\\Auth\\Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\Projeto_biblioteca\\Views\\Auth\\Login.cshtml",
               "RelativeDocumentMoniker": "Projeto_biblioteca\\Views\\Auth\\Login.cshtml",
-              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\Projeto_biblioteca\\Views\\Auth\\Login.cshtml",
+              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\Projeto_biblioteca\\Views\\Auth\\Login.cshtml",
               "RelativeToolTip": "Projeto_biblioteca\\Views\\Auth\\Login.cshtml",
               "ViewState": "AgIAAEoAAAAAAAAAAAAYwHMAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
@@ -184,11 +197,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 9,
               "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\Projeto_biblioteca\\appsettings.json",
+              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\Projeto_biblioteca\\appsettings.json",
               "RelativeDocumentMoniker": "Projeto_biblioteca\\appsettings.json",
-              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\Projeto_biblioteca\\appsettings.json",
+              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\Projeto_biblioteca\\appsettings.json",
               "RelativeToolTip": "Projeto_biblioteca\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
@@ -197,13 +210,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 7,
               "Title": "Autores.cs",
-              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\Projeto_biblioteca\\Models\\Autores.cs",
+              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\Projeto_biblioteca\\Models\\Autores.cs",
               "RelativeDocumentMoniker": "Projeto_biblioteca\\Models\\Autores.cs",
-              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\Projeto_biblioteca\\Models\\Autores.cs",
+              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\Projeto_biblioteca\\Models\\Autores.cs",
               "RelativeToolTip": "Projeto_biblioteca\\Models\\Autores.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAIA0wAUAAAAWAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-09-06T00:39:54.564Z",
               "EditorCaption": ""
@@ -212,9 +225,9 @@
               "$type": "Document",
               "DocumentIndex": 8,
               "Title": "SessionKeys.cs",
-              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\Projeto_biblioteca\\Autenticacao\\SessionKeys.cs",
+              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\Projeto_biblioteca\\Autenticacao\\SessionKeys.cs",
               "RelativeDocumentMoniker": "Projeto_biblioteca\\Autenticacao\\SessionKeys.cs",
-              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\Projeto_biblioteca\\Autenticacao\\SessionKeys.cs",
+              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\Projeto_biblioteca\\Autenticacao\\SessionKeys.cs",
               "RelativeToolTip": "Projeto_biblioteca\\Autenticacao\\SessionKeys.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -223,11 +236,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 5,
               "Title": "AuthController.cs",
-              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\Projeto_biblioteca\\Controllers\\AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\Projeto_biblioteca\\Controllers\\AuthController.cs",
               "RelativeDocumentMoniker": "Projeto_biblioteca\\Controllers\\AuthController.cs",
-              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\Projeto_biblioteca\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\Projeto_biblioteca\\Controllers\\AuthController.cs",
               "RelativeToolTip": "Projeto_biblioteca\\Controllers\\AuthController.cs",
               "ViewState": "AgIAABwAAAAAAAAAAAAcwC4AAAAzAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -237,171 +250,147 @@
             {
               "$type": "Document",
               "DocumentIndex": 11,
-              "Title": "AutoresController.cs",
-              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\Projeto_biblioteca\\Controllers\\AutoresController.cs",
-              "RelativeDocumentMoniker": "Projeto_biblioteca\\Controllers\\AutoresController.cs",
-              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\Projeto_biblioteca\\Controllers\\AutoresController.cs",
-              "RelativeToolTip": "Projeto_biblioteca\\Controllers\\AutoresController.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBgAAAA6AAAAAAAAAA==",
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\Projeto_biblioteca\\Program.cs",
+              "RelativeDocumentMoniker": "Projeto_biblioteca\\Program.cs",
+              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\Projeto_biblioteca\\Program.cs",
+              "RelativeToolTip": "Projeto_biblioteca\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-06T00:48:38.403Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\Projeto_biblioteca\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "Projeto_biblioteca\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\Projeto_biblioteca\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "Projeto_biblioteca\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAA3AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-05T23:32:46.185Z",
+              "WhenOpened": "2025-10-03T23:19:34.198Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 12,
-              "Title": "GenerosController.cs",
-              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\Projeto_biblioteca\\Controllers\\GenerosController.cs",
-              "RelativeDocumentMoniker": "Projeto_biblioteca\\Controllers\\GenerosController.cs",
-              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\Projeto_biblioteca\\Controllers\\GenerosController.cs",
-              "RelativeToolTip": "Projeto_biblioteca\\Controllers\\GenerosController.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBAAAAAcAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-06T00:28:57.749Z",
-              "EditorCaption": ""
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\Projeto_biblioteca\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Projeto_biblioteca\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\Projeto_biblioteca\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Projeto_biblioteca\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-05T23:32:46.185Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 13,
               "Title": "SessionAuthorizeAttribute.cs",
-              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\Projeto_biblioteca\\Autenticacao\\SessionAuthorizeAttribute.cs",
+              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\Projeto_biblioteca\\Autenticacao\\SessionAuthorizeAttribute.cs",
               "RelativeDocumentMoniker": "Projeto_biblioteca\\Autenticacao\\SessionAuthorizeAttribute.cs",
-              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\Projeto_biblioteca\\Autenticacao\\SessionAuthorizeAttribute.cs",
+              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\Projeto_biblioteca\\Autenticacao\\SessionAuthorizeAttribute.cs",
               "RelativeToolTip": "Projeto_biblioteca\\Autenticacao\\SessionAuthorizeAttribute.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-03T22:27:36.591Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-03T22:27:36.591Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 15,
               "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\Projeto_biblioteca\\Views\\Autores\\Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\Projeto_biblioteca\\Views\\Autores\\Index.cshtml",
               "RelativeDocumentMoniker": "Projeto_biblioteca\\Views\\Autores\\Index.cshtml",
-              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\Projeto_biblioteca\\Views\\Autores\\Index.cshtml",
+              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\Projeto_biblioteca\\Views\\Autores\\Index.cshtml",
               "RelativeToolTip": "Projeto_biblioteca\\Views\\Autores\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-06T00:49:48.764Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-06T00:49:48.764Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 14,
               "Title": "CriarAutor.cshtml",
-              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\Projeto_biblioteca\\Views\\Autores\\CriarAutor.cshtml",
+              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\Projeto_biblioteca\\Views\\Autores\\CriarAutor.cshtml",
               "RelativeDocumentMoniker": "Projeto_biblioteca\\Views\\Autores\\CriarAutor.cshtml",
-              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\Projeto_biblioteca\\Views\\Autores\\CriarAutor.cshtml",
+              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\Projeto_biblioteca\\Views\\Autores\\CriarAutor.cshtml",
               "RelativeToolTip": "Projeto_biblioteca\\Views\\Autores\\CriarAutor.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-06T00:49:16.449Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-06T00:49:16.449Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 19,
               "Title": "CriarGenero.cshtml",
-              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\Projeto_biblioteca\\Views\\Generos\\CriarGenero.cshtml",
+              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\Projeto_biblioteca\\Views\\Generos\\CriarGenero.cshtml",
               "RelativeDocumentMoniker": "Projeto_biblioteca\\Views\\Generos\\CriarGenero.cshtml",
-              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\Projeto_biblioteca\\Views\\Generos\\CriarGenero.cshtml",
+              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\Projeto_biblioteca\\Views\\Generos\\CriarGenero.cshtml",
               "RelativeToolTip": "Projeto_biblioteca\\Views\\Generos\\CriarGenero.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-06T00:31:56.804Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-06T00:31:56.804Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 20,
               "Title": "Generos.cs",
-              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\Projeto_biblioteca\\Models\\Generos.cs",
+              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\Projeto_biblioteca\\Models\\Generos.cs",
               "RelativeDocumentMoniker": "Projeto_biblioteca\\Models\\Generos.cs",
-              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\Projeto_biblioteca\\Models\\Generos.cs",
+              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\Projeto_biblioteca\\Models\\Generos.cs",
               "RelativeToolTip": "Projeto_biblioteca\\Models\\Generos.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-06T00:26:55.384Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-06T00:26:55.384Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 16,
               "Title": "CriarUsuario.cshtml",
-              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\Projeto_biblioteca\\Views\\Usuarios\\CriarUsuario.cshtml",
+              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\Projeto_biblioteca\\Views\\Usuarios\\CriarUsuario.cshtml",
               "RelativeDocumentMoniker": "Projeto_biblioteca\\Views\\Usuarios\\CriarUsuario.cshtml",
-              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\Projeto_biblioteca\\Views\\Usuarios\\CriarUsuario.cshtml",
+              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\Projeto_biblioteca\\Views\\Usuarios\\CriarUsuario.cshtml",
               "RelativeToolTip": "Projeto_biblioteca\\Views\\Usuarios\\CriarUsuario.cshtml",
               "ViewState": "AgIAAA4AAAAAAAAAAAAUwDIAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-05T23:19:34.413Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-05T23:19:34.413Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 17,
               "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\Projeto_biblioteca\\Views\\Usuarios\\Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\Projeto_biblioteca\\Views\\Usuarios\\Index.cshtml",
               "RelativeDocumentMoniker": "Projeto_biblioteca\\Views\\Usuarios\\Index.cshtml",
-              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\Projeto_biblioteca\\Views\\Usuarios\\Index.cshtml",
+              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\Projeto_biblioteca\\Views\\Usuarios\\Index.cshtml",
               "RelativeToolTip": "Projeto_biblioteca\\Views\\Usuarios\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-05T23:19:42.107Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-05T23:19:42.107Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 18,
               "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\Projeto_biblioteca\\Views\\Generos\\Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\Projeto_biblioteca\\Views\\Generos\\Index.cshtml",
               "RelativeDocumentMoniker": "Projeto_biblioteca\\Views\\Generos\\Index.cshtml",
-              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\Projeto_biblioteca\\Views\\Generos\\Index.cshtml",
+              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\Projeto_biblioteca\\Views\\Generos\\Index.cshtml",
               "RelativeToolTip": "Projeto_biblioteca\\Views\\Generos\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-06T00:43:54.275Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-06T00:43:54.275Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 21,
               "Title": "Usuarios.cs",
-              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\Projeto_biblioteca\\Models\\Usuarios.cs",
+              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\Projeto_biblioteca\\Models\\Usuarios.cs",
               "RelativeDocumentMoniker": "Projeto_biblioteca\\Models\\Usuarios.cs",
-              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\Projeto_biblioteca\\Models\\Usuarios.cs",
+              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\Projeto_biblioteca\\Models\\Usuarios.cs",
               "RelativeToolTip": "Projeto_biblioteca\\Models\\Usuarios.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-05T22:51:44.305Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-05T22:51:44.305Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 22,
               "Title": "Database.cs",
-              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\Projeto_biblioteca\\Data\\Database.cs",
+              "DocumentMoniker": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\Projeto_biblioteca\\Data\\Database.cs",
               "RelativeDocumentMoniker": "Projeto_biblioteca\\Data\\Database.cs",
-              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Projeto_biblioteca\\Projeto_biblioteca\\Data\\Database.cs",
+              "ToolTip": "C:\\Users\\3bmod\\Desktop\\Projeto_BibliotecaV2\\Projeto_biblioteca\\Data\\Database.cs",
               "RelativeToolTip": "Projeto_biblioteca\\Data\\Database.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-05T22:50:17.595Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-05T22:50:17.595Z"
             }
           ]
         }

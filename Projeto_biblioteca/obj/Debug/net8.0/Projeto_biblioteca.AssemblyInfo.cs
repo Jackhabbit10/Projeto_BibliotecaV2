@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Projeto_biblioteca")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+42342fffb20671ba1838db2cdff9775791fa656a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+75877176975dccf9c6d32d8855c7f6468d91c1c2")]
 [assembly: System.Reflection.AssemblyProductAttribute("Projeto_biblioteca")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Projeto_biblioteca")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

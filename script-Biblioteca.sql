@@ -112,6 +112,38 @@ DELIMITER $$
     END $$
 DELIMITER ;
 
+DELIMITER $$ 
+DROP PROCEDURE IF EXISTS sp_autor_listar $$ 
+CREATE PROCEDURE sp_autor_listar() 
+BEGIN 
+  SELECT id, nome FROM autor ORDER BY nome; 
+END $$ 
+DELIMITER ; 
+
+DELIMITER $$ 
+DROP PROCEDURE IF EXISTS sp_genero_listar $$ 
+CREATE PROCEDURE sp_genero_listar() 
+BEGIN 
+  SELECT id, nome FROM genero ORDER BY nome; 
+END $$ 
+DELIMITER ; 
+
+DELIMITER $$ 
+DROP PROCEDURE IF EXISTS sp_editora_listar $$ 
+CREATE PROCEDURE sp_editora_listar() 
+BEGIN 
+  SELECT id, nome FROM editora ORDER BY nome; 
+END $$ 
+DELIMITER ; 
+
+DELIMITER $$ 
+DROP PROCEDURE IF EXISTS sp_livro_listar $$ 
+CREATE PROCEDURE sp_livro_listar() 
+BEGIN 
+  SELECT id, nome FROM editora ORDER BY nome; 
+END $$ 
+DELIMITER ; 
+
 CALL sp_usuario_criar(
     'João Admin',
     'joao@biblioteca.com',
@@ -135,12 +167,16 @@ CALL sp_livro_criar(
     'Memorias Póstumulas de Brás Cubas',
     1,
     1,
-    3,
+    1,
     1881,
     9783161484100,
     40,
     20
 );
+
+call sp_autor_listar();
+call sp_genero_listar();
+call sp_editora_listar();
 
 select * from Usuarios;
 select * from genero;
